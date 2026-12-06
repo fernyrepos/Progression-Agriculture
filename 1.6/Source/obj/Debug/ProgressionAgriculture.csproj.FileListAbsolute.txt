@@ -1,0 +1,5 @@
+/Users/ferny/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Progression-Agriculture/1.6/Assemblies/ProgressionAgriculture.dll
+/Users/ferny/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Progression-Agriculture/1.6/Source/obj/Debug/ProgressionAgriculture.csproj.AssemblyReference.cache
+/Users/ferny/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Progression-Agriculture/1.6/Source/obj/Debug/ProgressionAgriculture.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ferny/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Progression-Agriculture/1.6/Source/obj/Debug/ProgressionAgriculture.csproj.CoreCompileInputs.cache
+/Users/ferny/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Progression-Agriculture/1.6/Source/obj/Debug/ProgressionAgriculture.dll

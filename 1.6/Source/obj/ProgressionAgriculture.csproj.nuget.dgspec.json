@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/ferny/Library/Application Support/Steam/steamapps/common/RimWorld/RimWorldMac.app/Mods/Progression-Agriculture/1.6/Source/ProgressionAgriculture.csproj": {}
+    "/Users/ferny/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Progression-Agriculture/1.6/Source/ProgressionAgriculture.csproj": {}
   },
   "projects": {
-    "/Users/ferny/Library/Application Support/Steam/steamapps/common/RimWorld/RimWorldMac.app/Mods/Progression-Agriculture/1.6/Source/ProgressionAgriculture.csproj": {
+    "/Users/ferny/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Progression-Agriculture/1.6/Source/ProgressionAgriculture.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/ferny/Library/Application Support/Steam/steamapps/common/RimWorld/RimWorldMac.app/Mods/Progression-Agriculture/1.6/Source/ProgressionAgriculture.csproj",
+        "projectUniqueName": "/Users/ferny/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Progression-Agriculture/1.6/Source/ProgressionAgriculture.csproj",
         "projectName": "ProgressionAgriculture",
-        "projectPath": "/Users/ferny/Library/Application Support/Steam/steamapps/common/RimWorld/RimWorldMac.app/Mods/Progression-Agriculture/1.6/Source/ProgressionAgriculture.csproj",
+        "projectPath": "/Users/ferny/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Progression-Agriculture/1.6/Source/ProgressionAgriculture.csproj",
         "packagesPath": "/Users/ferny/.nuget/packages/",
-        "outputPath": "/Users/ferny/Library/Application Support/Steam/steamapps/common/RimWorld/RimWorldMac.app/Mods/Progression-Agriculture/1.6/Source/obj/",
+        "outputPath": "/Users/ferny/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Progression-Agriculture/1.6/Source/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/ferny/.nuget/NuGet/NuGet.Config"

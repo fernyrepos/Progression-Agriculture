@@ -11,7 +11,7 @@ namespace ProgressionAgriculture
 		public ProgressionAgricultureMod(ModContentPack pack) : base(pack)
 		{
 			harmony = new Harmony("ProgressionAgricultureMod");
-			harmony.PatchAll();
+			harmony.PatchAll(System.Reflection.Assembly.GetExecutingAssembly());
 			settings = GetSettings<ProgressionAgricultureModSettings>();
 		}
 
